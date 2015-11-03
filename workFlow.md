@@ -1,11 +1,11 @@
 # workflow
-## ectractRawText   
+## 1、ectractRawText   
 * [extractWikiPedia.jar](https://github.com/attardi/wikiextractor)
 * add code(1.replace(' ','_')    2.</entity/>+ makeInternalLink(title, label).... ) in the  replaceInternalLinks(text)
  
 * linux deal text : cat text Rawout.txt|grep -v '^\[\[....:  ' |grep .......   get entities2.txt
   
-## finish Vocabulary
+## 2、finish Vocabulary
 
 ### Mention-entity
 * meVocabulary.jar  
