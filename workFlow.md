@@ -11,6 +11,7 @@
 * meVocabulary.jar  
 * main implement: extractVocabulary, loadvocabulary.
 * **change first word of entity to upper, whether to change mention ????**
+* 遇到[[...]]这样的，entity改变大写，那么mention呢？？
 
 * add function:deleteNum(mention ,entityPro)
 ### Entity-mention
