@@ -1,5 +1,5 @@
 # workflow
-    ## ectractRawText   
+## ectractRawText   
 * [extractWikiPedia.jar](https://github.com/attardi/wikiextractor)
 * add code(1.replace(' ','_')    2.</entity/>+ makeInternalLink(title, label).... ) in the  replaceInternalLinks(text)
  
