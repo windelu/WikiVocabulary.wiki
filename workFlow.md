@@ -7,15 +7,17 @@
   
 ## 2、finish Vocabulary
 
+
+### Entity-mention
+* emVocabulary.jar
+* main implement: extractvocabulary , loadvocabulary
+* add function : outputvecMlist >> entity mention(sort by count)
+* save the first five  and  get the text that every line is [[entity|mention]]
+
 ### Mention-entity
 * meVocabulary.jar  
 * main implement: extractVocabulary, loadvocabulary.
 * **change first word of entity to upper, whether to change mention ????**
 * 遇到//[//[...//]//]这样的，entity改变大写，那么mention呢？？
-
 * add function:deleteNum(mention ,entityPro)
-### Entity-mention
-* emVocabulary.jar
-* main implement: extractvocabulary , loadvocabulary
-* add function : outputvecMlist >> entity mention(sort by count)
 
